@@ -2,6 +2,13 @@
   <img src="unnamed.jpg" width="100%" alt="Amrit Raj — Development banner" />
 </p>
 
+<p align="center">
+  <a href="https://amrit-raj-jh.vercel.app/Amrit_Raj_Resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-View%20%2F%20Download-00C853?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+  </a>
+</p>
+
+
 <div align="center">
 
 # Amrit Raj
@@ -120,9 +127,3 @@ Git/GitHub · C++/C · Docker · Vitest/Cypress · Vercel/Netlify · Postman · 
 **[Portfolio](https://amrit-raj-jh.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amrit-raj-5b2993343) · [amrit.raj.cg@gmail.com](mailto:amrit.raj.cg@gmail.com)**
 
 </div>
-
-<p align="center">
-  <a href="https://amrit-raj-jh.vercel.app/Amrit_Raj_Resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-View%20%2F%20Download-00C853?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
-  </a>
-</p>
