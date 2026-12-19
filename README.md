@@ -32,7 +32,7 @@
 ## 🧑‍💻 About Me
 
 - 🎓 B.E. Computer Engineering student (2025–Present) at **Swaminarayan University, Kalol, Gujarat** · Semester 2 at **Coding Gita**
-- 🚀 Building full-stack web platforms with **React 19, Next.js 16, Node.js/Express and FastAPI** — auth, payments-ready flows, admin dashboards, AI pipelines
+- 🚀 Building full-stack web platforms with **React 19, Next.js 16, Node.js/Express** — auth, payments-ready flows, admin dashboards, AI pipelines
 - 📱 Shipping cross-platform mobile apps with **React Native + Expo** — offline-first data, GPS/maps, voice and multilingual UX
 - 🎮 Started as a **JavaScript game builder** (Canvas, C++/SFML) — still where my love for interactive, real-time systems comes from
 - 🏆 **WCE National Hackathon 2026 Finalist** · Internal-SIH winner · merged PRs in **Git** and **FOSSASIA**
@@ -75,10 +75,10 @@ React Native · Expo Router · React Navigation · Expo Location/Maps · Camera 
 **Backend & Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,mongodb,postgres,prisma,supabase,redis" alt="Backend skills" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,mongodb,postgres,prisma,supabase,redis" alt="Backend skills" />
 </p>
 
-Node.js · Express 5 · Python · FastAPI · MongoDB/Mongoose · PostgreSQL/Prisma · Supabase · Socket.io · Redis/BullMQ · JWT/OAuth · Gemini & OpenAI APIs
+Node.js · Express 5 · Python · MongoDB/Mongoose · PostgreSQL/Prisma · Supabase · Socket.io · Redis/BullMQ · JWT/OAuth · Gemini & OpenAI APIs
 
 **Tools & Languages**
 
