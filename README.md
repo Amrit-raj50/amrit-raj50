@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="unnamed.jpg" width="100%" alt="Amrit Raj — Development banner" />
+</p>
+
 <div align="center">
 
 # Amrit Raj
