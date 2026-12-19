@@ -12,11 +12,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=640&height=40&lines=MERN+Stack+Developer;React+Native+Builder;JavaScript+Game+Builder;Open+Source+Contributor" alt="Typing roles" />
 </a>
 
-**🟢 Open to software engineering internships · Remote / Gujarat**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-amrit--raj--jh.vercel.app-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://amrit-raj-jh.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amrit_Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amrit-raj-5b2993343)
-[![Resume](https://img.shields.io/badge/Resume-PDF-7AA2F7?style=for-the-badge&logo=readthedocs&logoColor=white)](https://amrit-raj-jh.vercel.app/Amrit_Raj_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-amrit.raj.cg%40gmail.com-BB9AF7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amrit.raj.cg@gmail.com)
 [![X](https://img.shields.io/badge/X-%40AmritRaj0017-161B22?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AmritRaj0017)
 
@@ -122,3 +120,9 @@ Git/GitHub · C++/C · Docker · Vitest/Cypress · Vercel/Netlify · Postman · 
 **[Portfolio](https://amrit-raj-jh.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amrit-raj-5b2993343) · [amrit.raj.cg@gmail.com](mailto:amrit.raj.cg@gmail.com)**
 
 </div>
+
+<p align="center">
+  <a href="https://amrit-raj-jh.vercel.app/Amrit_Raj_Resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-View%20%2F%20Download-00C853?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+  </a>
+</p>
