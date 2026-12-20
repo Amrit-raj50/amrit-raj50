@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://amrit-raj-jh.vercel.app/Amrit_Raj_Resume.pdf">
+  <a href="[https://amrit-raj-jh.vercel.app/Amrit_Raj_Resume.pdf](https://drive.google.com/file/d/1l28VxbniuWOqPNCOv26qbt5OvVnEgHQJ/view?usp=sharing)">
     <img src="https://img.shields.io/badge/Resume-View%20%2F%20Download-00C853?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
 </p>
